@@ -1,40 +1,44 @@
 [
 	{
-		"name": "Aliens",
-		"leaderName": "Zyxxyz",
-		"adjective": ["alien"],
-		"startBias": ["Snow"],
-		"preferredVictoryType": "Scientific",
-		
-		"startIntroPart1": "We come in peace!",
-		"startIntroPart2": "This is an overpowered joke nation just as an example for the mods feature. Set Phasers to Obliterate!!",
-		
-		"declaringWar": "Resistance is futile! Prepare to be assimilated!",
-		"attacked": "You want to play? Very funny!",
-		"defeated": "How is it possible that those Apes hurt us? The galactic senate will take care of them.",
-		"introduction": "As superior galactic entities, you are not worthy of our attention.",
-		
-		"neutralHello": "How are you doing?",
-		//"neutralLetsHearIt": ["Go on.","What do you say?","You may begin."],
-		//"neutralNo": ["We absolutely refuse.","No!","I refuse."],
-		//"neutralYes": ["Very good.","Of course, yes.","That is very good."],
+		"name": "Hive",
+		"leaderName": "Empress Vess",
+		"adjective": ["hive"],
+		"startBias": ["Jungle", "Forest", "Grassland"],
+		"preferredVictoryType": "Domination",
+		"personality": "Expansionist",
 
-		"hateHello": "What do you want now?",
-		//"hateLetsHearIt": ["Speak!","What do you say?","Go on."],
-		//"hateNo": ["That is not possible!","We are not agreeing to that!","I beg your pardon?"],
-		//"hateYes": ["That is fine.","That is good enough.","Very well..."],
-		
-		//"afterPeace": "Very well, all that fighting was getting boring anyway.",
-		"tradeRequest": "We bestow you the honor of this trade offer.",
-		"denounced": "The accusations of primitive lifeforms are beneath us.",
-		"declaringfriendship": "Let us become like friends!",
+		"startIntroPart1": "The swarm stirs.",
+		"startIntroPart2": "For untold ages we bred in the dark, patient and numberless. Now the hive rises to claim the sunlit world. Two species share this earth — only one shall endure.",
 
-		"outerColor": [16,16,16],
-		"innerColor": [255,200,200],
-		"unique": "MANIFEST_DESTINY",
-		"cities": ["The Hive","Q'Throczan","Q'Chovex","Q'Imphet","Q'Omphead","Q'Grecoks","Q'Vrelzieks","Q'Vronens","Q'Aerlae",
-			"Q'Phulnoith","Q'Creved","Q'Xirqen","Q'Gax","Q'Threqals","Q'Bhilmuk","Q'Mazea","Q'Zomirs","Q'Drorkrex","Q'Honkrath",
-			"Q'Zulgra","Q'Vahars","Q'Crindith","Q'Raavraes","Q'Bhoknais","Qho'Qru","Q'Dateatz","Q'Elnad","Q'Izien","Qol'Ell",
-			"Q'Dhihien","Q'Naquiel","Q'Ugneon","Q'Straquks","Q'Nulptr","Q'Ohfahl"]
+		"declaringWar": "The swarm hungers. Your lands shall feed our brood.",
+		"attacked": "You dare strike the hive? Countless shall answer in our defense.",
+		"defeated": "The hive... is broken. But the swarm... never truly dies...",
+		"introduction": "We have watched you from the dark. The queen has judged you... edible.",
+
+		"neutralHello": "The hive greets you.",
+		//"neutralLetsHearIt": ["Speak.","The queen listens.","We hear you."],
+		//"neutralNo": ["The queen refuses.","No.","We refuse."],
+		//"neutralYes": ["It shall be so.","Agreed.","Very well."],
+
+		"hateHello": "What does the soft-shell want now?",
+		//"hateLetsHearIt": ["Speak.","We are listening.","Go on."],
+		//"hateNo": ["Never.","We refuse.","Do not waste our time."],
+		//"hateYes": ["Fine.","It is agreed.","Very well..."],
+
+		"tradeRequest": "The queen offers these gifts. Accept, and live within our shadow.",
+		"denounced": "You are carrion. We shall bury you.",
+		"declaringfriendship": "The swarm shall shelter you as our own.",
+
+		"outerColor": [40, 28, 8],
+		"innerColor": [235, 180, 45],
+		"unique": "The Swarm",
+		"uniques": [
+			"[+15]% [Food] [in all cities]",
+			"[+20]% [Production] [in all cities] [Military Units]"
+		],
+		"cities": ["The Hive", "Vess'Throne", "K'rill", "Chitina", "Antheum", "Vespid", "Cocoon", "Puparium", "Moult", "Chitinhold",
+			"Swarmspire", "Larvas", "Antennaris", "Hive'Korr", "Broodmarsh", "Tunnelnest", "Mandible", "Ovarium", "Grubwick",
+			"Spirach", "Waxhold", "Nectaris", "Dronekeep", "Queensreach", "Thornhusk", "Gristle", "Myriad", "Exuvia",
+			"Hive'Zharr", "K'thrix", "Beetlehome", "Fungusgard", "Chitterdeep", "Shellwall", "Honeycomb"]
 	}
 ]

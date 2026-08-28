@@ -1,21 +1,19 @@
 [
 	{
-		"name": "Holodeck",
+		"name": "Great Hive",
 		"replaces": "Circus Maximus",
-		"uniqueTo": "Aliens",
+		"uniqueTo": "Hive",
 		"cost": 480,
-		"happiness": 12,
-		"culture": 12,
-		"science": 12,
-		"maintenance": 96,
+		"happiness": 8,
+		"culture": 2,
 		"isNationalWonder": true,
 		"requiredBuildingInAllCities": "Colosseum",
 		"requiredTech": "Horseback Riding"
 	},
 	{
-		"name": "Breeders",
+		"name": "Spawning Pool",
 		"replaces": "Aqueduct",
-		"uniqueTo": "Aliens",
+		"uniqueTo": "Hive",
 		"cost": 80,
 		"hurryCostModifier": 160,
 		"happiness": 2,

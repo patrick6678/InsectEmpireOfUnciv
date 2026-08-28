@@ -1,17 +1,15 @@
 [
 	{
-		"name": "Phasers",
+		"name": "Bombardier",
 		"unitType": "Ranged",
-		"uniqueTo": "Aliens",
+		"uniqueTo": "Hive",
 		"replaces": "Machine Gun",
 		"movement": 2,
-		"strength": 90,
-		"rangedStrength": 36,
+		"strength": 72,
+		"rangedStrength": 40,
 		"range": 2,
-		"cost": 500,
+		"cost": 425,
 		"requiredTech": "Ballistics",
-		"requiredResource": "Uranium",
-		"promotions": ["Logistics","Accuracy I"],
-		"attackSound": "phasers"
+		"promotions": ["Accuracy I"]
 	}
 ]
