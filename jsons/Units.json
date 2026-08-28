@@ -1,15 +1,15 @@
 [
 	{
 		"name": "Bombardier",
-		"unitType": "Ranged",
+		"unitType": "Scout",
 		"uniqueTo": "Hive",
-		"replaces": "Machine Gun",
-		"movement": 2,
-		"strength": 72,
-		"rangedStrength": 40,
-		"range": 2,
-		"cost": 425,
-		"requiredTech": "Ballistics",
-		"promotions": ["Accuracy I"]
+		"replaces": "Scout",
+		"movement": 3,
+		"strength": 6,
+		"cost": 25,
+		"uniques": [
+			"[-50]% Strength <vs cities>",
+			"Unable to capture cities"
+		]
 	}
 ]

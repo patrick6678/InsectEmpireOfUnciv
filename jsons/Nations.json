@@ -3,9 +3,9 @@
 		"name": "Hive",
 		"leaderName": "Empress Vess",
 		"adjective": ["hive"],
-		"startBias": ["Jungle", "Forest", "Grassland"],
+		"startBias": ["Jungle", "Forest"],
 		"preferredVictoryType": "Domination",
-		"personality": "Expansionist",
+		//"personality": "Survivalist",
 
 		"startIntroPart1": "The swarm stirs.",
 		"startIntroPart2": "For untold ages we bred in the dark, patient and numberless. Now the hive rises to claim the sunlit world. Two species share this earth — only one shall endure.",
@@ -33,8 +33,7 @@
 		"innerColor": [235, 180, 45],
 		"unique": "The Swarm",
 		"uniques": [
-			"[+15]% [Food] [in all cities]",
-			"[+20]% [Production] [in all cities] [Military Units]"
+			"[+10]% [Food] [in all cities]"
 		],
 		"cities": ["The Hive", "Vess'Throne", "K'rill", "Chitina", "Antheum", "Vespid", "Cocoon", "Puparium", "Moult", "Chitinhold",
 			"Swarmspire", "Larvas", "Antennaris", "Hive'Korr", "Broodmarsh", "Tunnelnest", "Mandible", "Ovarium", "Grubwick",
