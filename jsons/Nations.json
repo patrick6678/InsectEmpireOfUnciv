@@ -5,7 +5,6 @@
 		"adjective": ["hive"],
 		"startBias": ["Jungle", "Forest"],
 		"preferredVictoryType": "Domination",
-		//"personality": "Survivalist",
 
 		"startIntroPart1": "The swarm stirs.",
 		"startIntroPart2": "For untold ages we bred in the dark, patient and numberless. Now the hive rises to claim the sunlit world. Two species share this earth — only one shall endure.",
@@ -16,15 +15,7 @@
 		"introduction": "We have watched you from the dark. The queen has judged you... edible.",
 
 		"neutralHello": "The hive greets you.",
-		//"neutralLetsHearIt": ["Speak.","The queen listens.","We hear you."],
-		//"neutralNo": ["The queen refuses.","No.","We refuse."],
-		//"neutralYes": ["It shall be so.","Agreed.","Very well."],
-
 		"hateHello": "What does the soft-shell want now?",
-		//"hateLetsHearIt": ["Speak.","We are listening.","Go on."],
-		//"hateNo": ["Never.","We refuse.","Do not waste our time."],
-		//"hateYes": ["Fine.","It is agreed.","Very well..."],
-
 		"tradeRequest": "The queen offers these gifts. Accept, and live within our shadow.",
 		"denounced": "You are carrion. We shall bury you.",
 		"declaringfriendship": "The swarm shall shelter you as our own.",
@@ -39,5 +30,175 @@
 			"Swarmspire", "Larvas", "Antennaris", "Hive'Korr", "Broodmarsh", "Tunnelnest", "Mandible", "Ovarium", "Grubwick",
 			"Spirach", "Waxhold", "Nectaris", "Dronekeep", "Queensreach", "Thornhusk", "Gristle", "Myriad", "Exuvia",
 			"Hive'Zharr", "K'thrix", "Beetlehome", "Fungusgard", "Chitterdeep", "Shellwall", "Honeycomb"]
+	},
+	{
+		"name": "Ant",
+		"leaderName": "Queen Myrmicina",
+		"adjective": ["ant", "myrmex"],
+		"startBias": ["Plains", "Hill"],
+		"preferredVictoryType": "Domination",
+
+		"startIntroPart1": "The colony marches.",
+		"startIntroPart2": "We built our empire in the earth below — tunnels upon tunnels, chambers of endless industry. Now we rise to claim the surface. Your kingdoms are but crumbs before us.",
+
+		"declaringWar": "The colony descends! You will be carried away piece by piece.",
+		"attacked": "The tunnels hold. The colony endures!",
+		"defeated": "The queen falls... the colony crumbles...",
+		"introduction": "We are legion without number. Bow, or be buried.",
+
+		"neutralHello": "The colony greets you.",
+		"hateHello": "Soft shell. Weak shell. Crushable shell.",
+		"tradeRequest": "The colony offers surplus. Accept, or refuse and starve.",
+		"denounced": "Your words are dust. We shall sweep them away.",
+		"declaringfriendship": "The colony recognizes an ally. Tread carefully.",
+
+		"outerColor": [180, 50, 20],
+		"innerColor": [200, 140, 30],
+		"unique": "The Colony",
+		"uniques": [
+			"All units move through Forest and Jungle Tiles in friendly territory as if they have roads. These tiles can be used to establish City Connections upon researching the Wheel.",
+			"Units in cities cost no Maintenance",
+			"[+20]% Strength for cities"
+		],
+		"cities": ["Myrmidia", "Formica", "Camponotus", "Atta Deep", "Solen", "Pheidole", "Dorylus", "Lasius", "Leptothorax", "Temnothorax",
+			"Tapinoma", "Cataglyphis", "Acropyga", "Eciton", "Diacamma", "Messor", "Aphaenogaster", "Gnamptogenys", "Ectatomma",
+			"Brachymyrmex", "Monomorium", "Linepithera", "Wasmannia", "Nylanderia", "Paratrechina", "Tapinome", "Iridomyrmex",
+			"Dendromyrmex", "Oecophylla", "Forelius", "Anoplolepis", "Harpegnathos", "Crematogaster", "Cardiocondyla"]
+	},
+	{
+		"name": "Bee",
+		"leaderName": "Queen Apis Prima",
+		"adjective": ["bee", "apian"],
+		"startBias": ["Plains", "Sun"],
+		"preferredVictoryType": "Cultural",
+
+		"startIntroPart1": "The hive hums.",
+		"startIntroPart2": "From the first blossom, we learned the art of order. Every wingbeat carries purpose, every cell holds perfection. We build in golden hexagons — a civilization of honey and wax, radiant under the sun.",
+
+		"declaringWar": "The swarm descends! Defend yourself, for we come uninvited.",
+		"attacked": "Our stings are many. You will learn this lesson.",
+		"defeated": "The queen has fallen... the comb cracks... the honey runs...",
+		"introduction": "We are the architects of sunlight. Walk among us, and you shall taste golden peace.",
+
+		"neutralHello": "The hive welcomes you, neighbor.",
+		"hateHello": "Why do you trample the flowers, war-maker?",
+		"tradeRequest": "The colony trades honey and wax. A fair exchange for your grain.",
+		"denounced": "Your malice is bitter. Only our nectar is sweet.",
+		"declaringfriendship": "The hives unite, two combs sharing one wall.",
+
+		"outerColor": [240, 200, 50],
+		"innerColor": [180, 130, 10],
+		"unique": "The Hex Comb",
+		"uniques": [
+			"[+1] Food from [Farm] tiles [in all cities]",
+			"[+20]% [Culture] [in all cities]",
+			"[2] Happiness from each type of luxury resource"
+		],
+		"cities": ["Apis", "Honorifica", "Melissopolis", "Thron Honey", "Coricia", "Propolis", "Waxspire", "Dronefall", "Nectaria",
+			"Funiculum", "Scopa", "Rostellum", "Tergite", "Stamenhive", "Pollinia", "Antheridium", "Spiracle", "Tymbal",
+			"Sternum", "Ligula", "Palpus", "Glossa", "Proboscis", "Ovisac", "Verruca", "Areola", "Scutum", "Notum",
+			"Pleuron", "Epimeron", "Syngenous", "Apoikia", "Melissa", "Kerkyra", "Thryios", "Ekthesis"]
+	},
+	{
+		"name": "Spider",
+		"leaderName": "Matriarch Arachne",
+		"adjective": ["spider", "arachnid"],
+		"startBias": ["Forest", "Mountain"],
+		"preferredVictoryType": "Domination",
+
+		"startIntroPart1": "The webs tremble.",
+		"startIntroPart2": "We wove this world from silk and patience. Every thread is a promise, every knot a trap. Sit still, and nothing bites. Move carelessly, and you feed the threads.",
+
+		"declaringWar": "Step lightly — your struggles will tangle my webs.",
+		"attacked": "Even the hunter can be caught in the snare.",
+		"defeated": "The threads unravel... the silk returns to dust...",
+		"introduction": "I watch from every corner. You cannot hide where I do not see you.",
+
+		"neutralHello": "The weaver watches.",
+		"hateHello": "You walk into my web and dare speak? How amusing.",
+		"tradeRequest": "Silk for silver. A simple exchange between careful creatures.",
+		"denounced": "Spit all you like — your venom does not reach me.",
+		"declaringfriendship": "Two webs may share a branch, so long as neither touches the other's threads.",
+
+		"outerColor": [60, 30, 60],
+		"innerColor": [160, 40, 40],
+		"unique": "The Living Web",
+		"uniques": [
+			"[+30]% Strength for cities",
+			"All units move through Forest and Jungle Tiles in friendly territory as if they have roads. These tiles can be used to establish City Connections upon researching the Wheel.",
+			"Units ignore terrain costs when moving into any tile with Hills"
+		],
+		"cities": ["Webwork", "Arachna", "Silkmere", "Venom Hollow", "Threadkeep", "Cobweb", "Sacris", "Spinneret", "Eyeheim",
+			"Jacinth", "Tarsus", "Pedipalp", "Opistho", "Abdomen", "Carapace", "Chelicera", "Fanghold", "Garden of Silk",
+			"Strandwick", "Snaremoor", "Coilfen", "Webspire", "Webwood", "Gloomthread", "Eight-eye", "Siltomb",
+			"Bightspinner", "Trapdoor", "Labyrinth", "Shadowcast", "Dreadweb", "Crawler's Rest", "Gastrolatera", "Emboul"]
+	},
+	{
+		"name": "Butterfly",
+		"leaderName": "Primeval Danaid",
+		"adjective": ["butterfly", "papilio"],
+		"startBias": ["Jungle", "Desert"],
+		"preferredVictoryType": "Science",
+
+		"startIntroPart1": "The wings unfold.",
+		"startIntroPart2": "We began as burrowing things, crawling in the dust. Then came the great change — chrysalis opened to sky, and we learned to paint the air. What was hidden now shines with colors beyond counting. Witness the metamorphosis.",
+
+		"declaringWar": "Your skies belong to us now. Watch the shadow pass overhead.",
+		"attacked": "Each scale we lose becomes a weapon.",
+		"defeated": "Wings torn... colors fading... back to the dark...",
+		"introduction": "We carry no army — only wings, and the fury they guard.",
+
+		"neutralHello": "The painted flight greets you from above.",
+		"hateHello": "Your dull eyes cannot grasp beauty — that is why you fight it.",
+		"tradeRequest": "Rare pigments and powders from deep nests. Trade fairly.",
+		"denounced": "Denouncers are fleeting. The colors endure.",
+		"declaringfriendship": "Two wings fly better than one — or so the migration says.",
+
+		"outerColor": [50, 80, 180],
+		"innerColor": [220, 170, 30],
+		"unique": "Metamorphosis",
+		"uniques": [
+			"[+30]% [Science] [in all cities]",
+			"[+20]% XP required for promotions",
+			"Allied City-States provide [Science] equal to [+15]% of what they produce for themselves"
+		],
+		"cities": ["Papilia", "Danais", "Argynnis", "Vanessa", "Heliconia", "Morpho", "Apatura", "Iphigenia", "Panacea",
+			"Iolanda", "Callimorpha", "Zerynthia", "Proteas", "Neptis", "Athyma", "Sihana", "Ypthima", "Melanargia",
+			"Euphaedra", "Charaxes", "Afronymphes", "Protesilaus", "Deudorix", "Colotes", "Euphorba", "Aloeus",
+			"Lampetis", "Jamides", "Catapa", "Catoptus", "Lepetus", "Spalgis", "Lamprothecla", "Nacaduba", "Pyrgus"]
+	},
+	{
+		"name": "Cockroach",
+		"leaderName": "Primal Blatta",
+		"adjective": ["cockroach", "blattoidea"],
+		"startBias": ["Desert", "Marsh"],
+		"preferredVictoryType": "Domination",
+
+		"startIntroPart1": "The scuttle begins.",
+		"startIntroPart2": "We were here before your kind crawled from the ocean. We survived when everything else perished. Floods, ice, fire, plague — none of them broke the lineage. You are the flash flood; we are the crack you wash away trying to fill.",
+
+		"declaringWar": "Go ahead. Strike at us. We do not break — we scatter, we return.",
+		"attacked": "A scratch. That is all? Good — now we know your strength.",
+		"defeated": "Perhaps... this time... we retreat deeper...",
+		"introduction": "Survive. Adapt. Endure. These are our laws. Nothing more, nothing less.",
+
+		"neutralHello": "The ancient ones greet you.",
+		"hateHello": "Look at you, all polished armor. So fragile.",
+		"tradeRequest": "We offer resilience. Our territories survive what others cannot.",
+		"denounced": "You denounce? How quaint. Denouncements die. We persist.",
+		"declaringfriendship": "An alliance of convenience. Useful while it lasts — and it usually does.",
+
+		"outerColor": [90, 60, 20],
+		"innerColor": [200, 160, 60],
+		"unique": "Primordial Survivor",
+		"uniques": [
+			"[+30]% Yield from pillaging tiles",
+			"[+20]% maintenance on road & railroads",
+			"Allied City-States provide [Food] equal to [+15]% of what they produce for themselves"
+		],
+		"cities": ["Blattodea", "Sheetwal", "Cocklebur", "Runabout", "Skurten", "Verminstead", "Scuttlegate", "Hiding Place",
+			"Noctua", "Phasmidae", "Cryptida", "Orcolina", "Shelterdeep", "Dark Warren", "Voidcrawl", "Cryptis",
+			"Tenebrio", "Lucifuga", "Capnodis", "Anobiidae", "Sternoxia", "Elateridae", "Dynastidae", "Scarabaeus",
+			"Atrichoplectron", "Urophylia", "Periplaneta", "Germanella", "Supella", "Ectobiidae", "Lamellicorn", "Mallada", "Dermaptera", "Gryllode"]
 	}
 ]
