@@ -1,24 +1,59 @@
 
 game.png
-size: 512, 256
+size: 1024, 256
 format: RGBA8888
 filter: MipMapLinearLinear, MipMapLinearLinear
 repeat: none
-BuildingIcons/Spawning_Pool
+BuildingIcons/Breeders
   rotate: false
   xy: 212, 112
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-BuildingIcons/Great_Hive
+BuildingIcons/Holodeck
   rotate: false
-  xy: 320, 4
+  xy: 428, 112
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 NationIcons/Hive
+  rotate: false
+  xy: 320, 112
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/ant
+  rotate: false
+  xy: 536, 112
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/bee
+  rotate: false
+  xy: 644, 112
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/butterfly
+  rotate: false
+  xy: 752, 112
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/cockroach
+  rotate: false
+  xy: 860, 112
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+NationIcons/spider
   rotate: false
   xy: 212, 4
   size: 100, 100
@@ -27,8 +62,15 @@ NationIcons/Hive
   index: -1
 UnitIcons/Bombardier
   rotate: false
-  xy: 4, 4
+  xy: 4, 12
   size: 200, 200
   orig: 200, 200
+  offset: 0, 0
+  index: -1
+UnitIcons/makebead-96x96
+  rotate: false
+  xy: 320, 8
+  size: 96, 96
+  orig: 96, 96
   offset: 0, 0
   index: -1
